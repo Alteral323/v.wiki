@@ -54,7 +54,7 @@ local ESP = Render.CreateOptionsButton({
 
 Creating options inside buttons is the same as doing it in tabs Here is a list of options you can put in modules.
 
-Slider
+## Slider
 
 ```lua
 ESP.CreateSlider({
@@ -69,7 +69,7 @@ ESP.CreateSlider({
 })
 ```
 
-ColorSlider
+## ColorSlider
 
 ```lua
 ESP.CreateColorSlider({
@@ -81,7 +81,7 @@ ESP.CreateColorSlider({
 })
 ```
 
-Toggle
+## Toggle
 
 ```lua
 ESP.CreateToggle({
@@ -98,7 +98,7 @@ ESP.CreateToggle({
 })
 ```
 
-Dropdown
+## Dropdown
 
 ```lua
 ESP.CreateDropdown({
@@ -110,7 +110,7 @@ ESP.CreateDropdown({
 })
 ```
 
-TextList
+## TextList
 
 ```lua
 ESP.CreateTextList({
@@ -128,7 +128,7 @@ ESP.CreateTextList({
 })
 ```
 
-CustomWindow
+## CustomWindow
 
 ```lua
 local overlay = GuiLibrary.CreateCustomWindow({
