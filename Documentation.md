@@ -22,7 +22,7 @@ GuiLibrary.ObjectsThatCanBeSaved
 From this point we will move on to creating modules
 
 # Creating Modules
-In the script we have tabs like Combat, Blatant, etc. Getting tabs is done by going through ObjectsThatCanBeSaved
+In the script we have tabs like `Combat`, `Blatant`, etc. Getting tabs is done by going through `ObjectsThatCanBeSaved`
 
 ```lua
 local Combat = GuiLibrary.ObjectsThatCanBeSaved.CombatWindow.Api
@@ -32,7 +32,9 @@ local Utility = GuiLibrary.ObjectsThatCanBeSaved.UtilityWindow.Api
 local World = GuiLibrary.ObjectsThatCanBeSaved.WorldWindow.Api
 ```
 
-Now that we have got the tabs its time to create buttons Creating stuff is done using tables
+Now that we have got the tabs its time to create buttons
+
+Creating stuff is done using tables
 
 ```lua
 local ESP = Render.CreateOptionsButton({
