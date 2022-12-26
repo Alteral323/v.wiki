@@ -4,7 +4,7 @@ The main basics in the top of your script should be this
 local GuiLibrary = loadstring(game:HttpGet("https://raw.githubusercontent.com/Alteral323/v/main/libs/ui.lua"))()()
 ```
 
-You can also make a custom save folder within `vape/Profiles` with a custom save file called `arsenal`
+You can also make a custom save folder within `vape-v4/Profiles` with a custom save file called `arsenal`
 ```lua
 local GuiLibrary = loadstring(game:HttpGet("https://raw.githubusercontent.com/Alteral323/v/main/libs/ui.lua"))()("joe hub", "arsenal")
 ```
@@ -133,7 +133,7 @@ ESP.CreateTextList({
 ```lua
 local overlay = GuiLibrary.CreateCustomWindow({
     Name = "Overlay", 
-    Icon = "vape/assets/TargetIcon1.png", -- currently you have to use vape assets for icons, this may change in the future
+    Icon = "vape-v4/assets/TargetIcon1.png", -- currently you have to use vape assets for icons, this may change in the future
     IconSize = 16 -- size in width to not look ugly
 })
 overlay.Bypass = true -- making the window position save properly
